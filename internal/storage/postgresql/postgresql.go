@@ -4,10 +4,11 @@ import (
 	"database/sql"
 	"fmt"
 	"errors" 
-	"github.com/jackc/pgconn"
-
-
+	
 	"url-shortener/internal/storage"
+
+	"github.com/jackc/pgconn"
+	_ "github.com/jackc/pgx/v5/stdlib"
 )
 
 type Storage struct {
